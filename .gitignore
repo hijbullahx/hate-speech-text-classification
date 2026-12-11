@@ -12,7 +12,7 @@ env/
 .ipynb_checkpoints/
 */.ipynb_checkpoints/*
 
-# Model checkpoints & weights (too large for git)
+# Model checkpoints, cached embeddings & intermediate probs
 *.pt
 *.pth
 *.bin
@@ -25,12 +25,9 @@ wandb/
 logs/
 runs/
 results/
-
-# Embeddings & cache
-*.vec
-*.txt.gz
-*.zip
-.cache/
+outputs/
+cache/
+glove.twitter.27B*
 
 # OS
 .DS_Store
